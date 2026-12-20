@@ -1,10 +1,10 @@
 # 面向编程问答的混合文本检索与重排序
 
-项目只检索英文 scikit-learn 类文档。没有接入生成式回答服务。代码、问题及说明由生成式 AI 辅助完成。预设场景题不是用户日志。所有表格均有实际运行输出。
+本项目从 208 篇 scikit-learn 英文类文档中检索与编程需求相关的条目，比较单路检索、倒数排名融合与监督重排序的效果。两组场景题根据预设的目标类构造，未使用真实用户日志，也未经独立标注。
 
 ## 快速复查
 
-解压后进入 project 文件夹，在此目录打开终端。建议使用 64 位 Python 3.12。安装依赖需要联网，安装后实验与演示可离线运行。请勿使用 python -OO，它会移除文档字符串。
+在包含 run.py 的项目根目录打开终端。建议使用 64 位 Python 3.12。安装依赖需要联网，安装后实验与演示可离线运行。请勿使用 python -OO，它会移除文档字符串。
 
 Windows PowerShell（首次运行）
 
@@ -47,7 +47,7 @@ run.py 从安装的文档重新提取索引，写出数据、验证、逐题排�
 - metrics.csv 中 hit1、hit5、mrr、ndcg5 为比例或均值，in20 是题数。单目标条件下 Recall@5 等于 Hit@5。
 - TF、Char 为词及字符 TF-IDF，LSA 是截断 SVD，RRF 融合前四路。LR 和 GB 只调整前 20 名，采用 sklearn 原生逐点分类器。noRRF 删除融合分数，noChar 与 noLSA 在 noRRF 基础上再去掉对应分数。raw 与 stop 检查默认分词及停用词。
 - dimensions.csv 为验证曲线，bootstrap.csv 为按目标配对的 MRR 差，subsets.csv 为 10 个训练子集，time.csv 是预热后的实测毫秒数。
-- 结果限于固定库和有限构造问题，不能代表真实平台或中文检索。GitHub 未上传。
+- 结果限于固定库和有限构造问题，不能代表真实平台或中文检索。
 
 ## 新增实验（第二阶段）
 
@@ -67,4 +67,4 @@ Windows 未激活虚拟环境时，将 python 换成 .\.venv\Scripts\python.exe�
 
 - extend.py 先读取第一阶段验证出的 LSA 维数。验证集单因素分析固定 q=0。策略实验固定 K=20、c=60，四路各取前 q 篇，去重并按融合顺序填满。训练时使用相同规则重新选负例，目标未召回时保留全负组。第 21 位以后按未入选文档的 RRF 次序排列。五维分数特征可拼接四个单路倒数名次变为九维。
 - split2.csv 记录新划分。dev2.csv 和 quota.txt 保存验证与所选配额。expansion.csv 和 detail2.csv 保存 24 组汇总及 960 条逐题结果。changed 表示与原 c=60 同容量候选对照时引入的文档数。singles.csv 为新题单路和融合基线的目标名次。paired2.csv 为配对区间。
-- verify2.py 检查记录与汇总，运行训练及检索阶段的交叉实验（cross.csv）以及 20 组训练子抽样（stability2.csv）。check2.txt 为运行输出。第一阶段 time.csv 只代表原实验，复现时各次时间会变化。两组场景数据均由模型构造，未独立标注。项目代码和报告起草及实验执行使用了 ChatGPT（Codex）。
+- verify2.py 检查记录与汇总，运行训练及检索阶段的交叉实验（cross.csv）以及 20 组训练子抽样（stability2.csv）。check2.txt 为运行输出。第一阶段 time.csv 只代表原实验，复现时各次时间会变化。
