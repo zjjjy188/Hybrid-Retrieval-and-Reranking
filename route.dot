@@ -1,0 +1,12 @@
+digraph route {
+graph[rankdir=TB,bgcolor="white",nodesep=.25,ranksep=.25,pad=.12]
+node[shape=box,style="rounded,filled",fontname="Noto Sans CJK SC",fontsize=13,margin=".18,.08",color="#9abacb",fillcolor="#edf4f8",fontcolor="#153651"]
+edge[color="#56788c",arrowsize=.64]
+a[label="固定索引 208 篇  ·  3 篇仅供检索"]
+b[label="阶段一    133 条训练摘要  /  36 条验证摘要  /  36 道场景题",fillcolor="#d6f0e9"]
+c[label="训练摘要中划出 48 个目标\n另拟 48 道场景题"]
+d[label="阶段二    85 条训练摘要  /  36 条验证摘要  /  48 道新题",fillcolor="#ffebd8"]
+e[label="验证集比较候选数与融合常数\n确定每路保留数量"]
+g[label="新题评测及误差分析\n训练与检索规则交叉对照"]
+a->b->c->d;d->e;e->g[constraint=false];{rank=same;e;g};d->g
+}

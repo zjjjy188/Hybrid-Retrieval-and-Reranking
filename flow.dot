@@ -1,0 +1,9 @@
+digraph model {
+graph[rankdir=LR, bgcolor="white",nodesep=.14,ranksep=.33,pad=.12]
+node[shape=box,style="rounded,filled",fontname="Noto Sans CJK SC",fontsize=13,margin=".13,.10",color="#9abacb",fillcolor="#edf4f8",fontcolor="#153651"]
+edge[color="#56788c",arrowsize=.64]
+a[label="英文查询\n208 篇文档"];b[label="词级 TF-IDF"];c[label="BM25"];d[label="LSA"];e[label="字符级 TF-IDF"]
+m[label="四路排名融合\n按 RRF 补足",fillcolor="#d6f0e9"];h[label="各路前 q 篇\n合并并去重",fillcolor="#ffebd8"]
+n[label="固定 20 篇\n候选文档"];r[label="逻辑回归\n重新排序",fillcolor="#d6f0e9"]
+a->{b c d e};{b c d e}->m;m->n;n->r;{rank=same;h;m};h->n;d->h[style=dashed,arrowhead=none];e->h[style=dashed,arrowhead=none];b->h[style=dashed,arrowhead=none];c->h[style=dashed,arrowhead=none]
+}

@@ -1,0 +1,34 @@
+complementarity
+Char   False  True 
+BM25               
+False      7      5
+True       3     21
+BM25 and RRF
+RRF    False  True 
+BM25               
+False      1      3
+True       1     31
+scenario  False  True 
+summary               
+False         4      1
+True          7     24
+summary vs scenario 11 9
+queries containing contiguous class name [('PCA', 'Principal component analysis (PCA).'), ('DBSCAN', 'Perform DBSCAN clustering from vector array or distance matrix.'), ('GaussianNB', 'Gaussian Naive Bayes (GaussianNB).'), ('Lasso', 'Linear Model trained with L1 prior as regularizer (aka the Lasso).'), ('DummyClassifier', 'DummyClassifier makes predictions that ignore the input features.')]
+                                               query  rank             first
+Remove constant columns without using target labels.    24         LassoLars
+       constant columns without using target labels.   208 ColumnTransformer
+                                                  query  rank              first
+Fit least squares regression with a squared L2 penalty.     6       SGDRegressor
+       Fit least  regression with a squared L2 penalty.    20 LogisticRegression
+                                                                                     query  rank              first
+Sample a limited number of parameter combinations from distributions for cross validation.     2  TheilSenRegressor
+       Sample a  number of parameter combinations from distributions for cross validation.     1 RandomizedSearchCV
+                                                       query  rank              first
+Generate squared terms and pairwise products of my features.     1 PolynomialFeatures
+        Generate squared terms and pairwise  of my features.     4       ClassicalMDS
+                                                                  query  rank             first
+Apply different preprocessing steps to numeric and categorical columns.     7    DictVectorizer
+       Apply different preprocessing steps to  and categorical columns.     4 HashingVectorizer
+All 60 aggregate rows verified.
+Same BM25 target ranks after typo and deletion: 36
+VarianceThreshold score and zero ties 0.0 41

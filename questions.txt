@@ -1,0 +1,36 @@
+SimpleImputer|How can I fill missing cells with each column's median?
+KNNImputer|Estimate missing entries using values from the nearest rows.
+MissingIndicator|Turn the positions of missing values into a binary mask.
+StandardScaler|How do I center each feature and give it unit variance?
+RobustScaler|Scale variables using the median and interquartile range to resist outliers.
+MinMaxScaler|Rescale each column into the range zero to one.
+OneHotEncoder|I need a separate binary column for each category.
+OrdinalEncoder|Map categories in each input column to integer codes.
+PolynomialFeatures|Generate squared terms and pairwise products of my features.
+ColumnTransformer|Apply different preprocessing steps to numeric and categorical columns.
+Pipeline|Chain preprocessing and a final classifier so they fit together.
+TfidfVectorizer|Convert raw documents to vectors weighted by inverse document frequency.
+CountVectorizer|Turn a collection of text into a sparse matrix of token counts.
+HashingVectorizer|Vectorize streaming text with a hash function without storing a vocabulary.
+TruncatedSVD|How can I reduce a sparse term matrix without centering it using singular vectors?
+PCA|Project centered data onto orthogonal directions of maximum variance.
+TSNE|Visualize high dimensional samples in two dimensions using neighborhood probabilities and perplexity.
+KMeans|Partition samples into k groups by minimizing distances to centroids with full batch updates.
+DBSCAN|Find clusters of arbitrary shape with a fixed neighborhood radius and label noise.
+AgglomerativeClustering|Build a hierarchy by merging clusters using Ward linkage.
+IsolationForest|Detect anomalies through short paths in randomized trees.
+LocalOutlierFactor|Score outliers by comparing local density to that of neighbors.
+LogisticRegression|Fit a linear classifier with log odds and a choice of solvers including lbfgs.
+RandomForestClassifier|Classify by averaging probabilities from decision trees trained on bootstrap samples with random feature subsets.
+SVC|Use a support vector classifier with an RBF kernel and a C penalty.
+KNeighborsClassifier|Predict a class by voting among a fixed number of nearest training points.
+GaussianNB|Use naive Bayes when continuous features follow Gaussian distributions.
+Ridge|Fit least squares regression with a squared L2 penalty.
+Lasso|Which linear regression uses an L1 penalty to set coefficients to zero?
+ElasticNet|Combine L1 and L2 penalties in one linear regression.
+DummyClassifier|Build a baseline classifier that always predicts the most frequent class.
+SelectKBest|Retain a fixed number of highest scoring features from a univariate test.
+VarianceThreshold|Remove constant columns without using target labels.
+GridSearchCV|Exhaustively evaluate every combination of hyperparameters using cross validation.
+RandomizedSearchCV|Sample a limited number of parameter combinations from distributions for cross validation.
+CalibratedClassifierCV|Calibrate classifier probabilities with sigmoid or isotonic regression on held out folds.

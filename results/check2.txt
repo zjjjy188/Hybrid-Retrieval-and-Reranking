@@ -1,0 +1,35 @@
+   train_q  test_q  first  top5  top20       mrr     ndcg5
+0        0       0     21    39     46  0.620986  0.656127
+1        0       2     21    39     46  0.620986  0.656127
+2        2       0     23    39     46  0.647234  0.675677
+3        2       2     23    39     46  0.647234  0.675677
+q                    0   2   3   5
+target                            
+CategoricalNB        2   1   1   1
+IsotonicRegression   7   6   6   6
+LabelEncoder         8   9   9   9
+LabelPropagation    69  69  69  20
+LassoCV              4   3   3   4
+QuantileRegressor    2   1   1   1
+RFECV                3   2   2   2
+                         target  changed
+679              DictVectorizer        2
+682                     FastICA        1
+688          IsotonicRegression        1
+718  TransformedTargetRegressor        1
+TF [np.float64(0.375), np.float64(0.7291666666666666), np.float64(0.5264517965215098), np.float64(0.5572059114090481)]
+BM25 [np.float64(0.4583333333333333), np.float64(0.75), np.float64(0.5896266841679048), np.float64(0.6180148791329486)]
+LSA [np.float64(0.375), np.float64(0.7708333333333334), np.float64(0.5305887428699799), np.float64(0.5740769996387601)]
+Char [np.float64(0.4166666666666667), np.float64(0.8125), np.float64(0.5797029022582606), np.float64(0.6237283606624106)]
+RRF [np.float64(0.4166666666666667), np.float64(0.7708333333333334), np.float64(0.5908615463642638), np.float64(0.6166943168736406)]
+Verified all 24 configurations and 960 records.
+MRR delta across 20 paired samples count    20.000000
+mean      0.003338
+std       0.010211
+min      -0.021157
+25%       0.000000
+50%       0.001885
+75%       0.010962
+max       0.027711
+dtype: float64 12 4 4
+New training positives ['LedoitWolf']

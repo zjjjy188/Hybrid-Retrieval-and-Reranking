@@ -1,0 +1,48 @@
+AdaBoostClassifier|How do I build a classifier that repeatedly gives more weight to examples misclassified in the last round?
+BaggingRegressor|I want to fit my own base regressor on many bootstrap samples and average the predictions.
+Binarizer|Turn every value above a fixed cutoff into one and the rest into zero.
+BisectingKMeans|Can I partition a dataset by repeatedly splitting an existing cluster into two with k means?
+CategoricalNB|Classify observations using naive Bayes when each feature stores a discrete category index.
+ClassifierChain|For multilabel prediction I need earlier predicted labels as inputs for later binary classifiers.
+DecisionTreeClassifier|Learn one classification tree with Gini impurity and let me inspect its leaf nodes.
+DictVectorizer|How can I build a feature matrix from a list of Python dictionaries and keep the feature names?
+DummyRegressor|I need a regression baseline that always returns the median of the training targets.
+ExtraTreesClassifier|Train an ensemble of extremely randomized trees for classification using random split thresholds.
+FastICA|Separate mixed signals into statistically independent sources by fixed point iteration.
+FeatureHasher|Map dictionaries into a fixed length sparse vector using signed hashes without learning a vocabulary.
+FeatureUnion|Run several transformers on the same input in parallel and concatenate their outputs.
+GaussianMixture|Fit a mixture of normal distributions by expectation maximization and get membership probabilities.
+GaussianProcessRegressor|Predict a continuous response with a Gaussian process and return its posterior standard deviation.
+IncrementalPCA|Compute principal components in small batches because the full matrix does not fit in memory.
+IsotonicRegression|Fit a nondecreasing relationship between a single input and a continuous response.
+KNeighborsRegressor|Predict a numeric target by averaging the responses of the nearest k training examples.
+KernelDensity|Estimate a probability density from samples with a Gaussian kernel and adjustable bandwidth.
+KernelPCA|Can I extract nonlinear principal components with a polynomial kernel?
+LabelEncoder|Convert a one dimensional target array of class names to consecutive integers starting at zero.
+LabelPropagation|Spread class information across a graph from a small labeled subset with hard clamping.
+LassoCV|Automatically select the L1 regression penalty by cross validation along a regularization path.
+LatentDirichletAllocation|Learn a probabilistic topic model with Dirichlet priors from word counts.
+LinearRegression|Fit ordinary least squares without any regularization and return the intercept.
+LinearSVC|I need a scalable linear support vector classifier using liblinear and squared hinge loss.
+MLPClassifier|Train a feedforward neural network with two hidden layers for multiclass prediction using Adam.
+MaxAbsScaler|Scale columns by their maximum absolute value without destroying sparsity.
+MultiOutputRegressor|Fit one independent copy of my regressor per target variable.
+MultinomialNB|Train a naive Bayes classifier for documents represented by token occurrence counts.
+NMF|Factor a matrix of positive measurements into two nonnegative matrices using coordinate descent.
+NearestCentroid|Assign a sample to the class with the closest class mean.
+Normalizer|Scale each row of vectors separately to unit Euclidean length.
+OneClassSVM|Learn the support of a distribution from normal examples only using a kernel machine with nu.
+OneVsOneClassifier|Fit a separate binary estimator for every pair of classes.
+PoissonRegressor|Model count data with a log link and a Poisson distribution in a generalized linear model.
+PowerTransformer|Reduce skew with a Yeo Johnson transformation that accepts negative observations.
+QuantileRegressor|Estimate the conditional 90th percentile with a linear model and pinball loss.
+QuantileTransformer|Map the empirical distribution of each column to a uniform distribution using ranks.
+RFECV|Eliminate the least important features recursively and use cross validation to choose how many to keep.
+RandomForestRegressor|Average predictions of bootstrap decision trees to estimate a continuous target with random feature subsets.
+SelectPercentile|Retain a specified percentage of features with the best univariate scores.
+SequentialFeatureSelector|Add one feature at a time using a greedy forward search and cross validation scores.
+SplineTransformer|Expand a continuous predictor into a basis of B splines with specified knots.
+StackingClassifier|Use out of fold predictions of several classifiers as input to a final classifier.
+TfidfTransformer|I already have a count matrix and only need to apply inverse document frequency weighting.
+TransformedTargetRegressor|Fit on logarithms of the target and automatically invert the transformation at prediction time.
+VotingClassifier|Combine several classifiers with a weighted soft vote over class probabilities.
